@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markus - Вики</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Markus</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="map/index.html" class="nav-link">Карта</a>
+                <a href="changelog.html" class="nav-link">История изменений</a>
+                <a href="transport.html" class="nav-link">Транспорт</a>
+                <a href="businesses.html" class="nav-link">Бизнесы</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 class="logo">Markus</h1>
+            <p class="subtitle">Общие категории</p>
+            <p class="description">Здесь Вы можете найти любую информацию о проекте Markus, его игровых системах и
+                серверах</p>
+        </header>
+
+
+        <div class="banner-section">
+            <div class="banner">
+                <h3>Зимний пропуск 2026</h3>
+                <p>Выполняйте сезонные задания и получайте уникальные награды</p>
+            </div>
+        </div>
+
+        <div class="categories-section">
+            <div class="category-grid">
+                <a href="map/index.html" class="category-item">
+                    <span class="category-icon">🗺️</span>
+                    <span class="category-text">Карта</span>
+                    <span class="category-desc">Карта со всеми локациями</span>
+                </a>
+                <a href="changelog.html" class="category-item">
+                    <span class="category-icon">🔮</span>
+                    <span class="category-text">История изменений</span>
+                    <span class="category-desc">Обновления и изменения на проекте</span>
+                </a>
+                <a href="clothing/male.html" class="category-item">
+                    <span class="category-icon">👨🏻</span>
+                    <span class="category-text">Мужская одежда</span>
+                    <span class="category-desc">Показ мод для мужчин</span>
+                </a>
+                <a href="clothing/female.html" class="category-item">
+                    <span class="category-icon">👱🏻‍♀️</span>
+                    <span class="category-text">Женская одежда</span>
+                    <span class="category-desc">Показ мод для женщин</span>
+                </a>
+                <div class="category-item">
+                    <span class="category-icon">🏠</span>
+                    <span class="category-text">Недвижимость</span>
+                    <span class="category-desc">Полная информация о недвижимости</span>
+                </div>
+                <a href="businesses.html" class="category-item">
+                    <span class="category-icon">💰</span>
+                    <span class="category-text">Бизнесы</span>
+                    <span class="category-desc">Продвинутый вариант заработка</span>
+                </a>
+                <a href="transport.html" class="category-item">
+                    <span class="category-icon">🚗</span>
+                    <span class="category-text">Транспорт</span>
+                    <span class="category-desc">Весь доступный транспорт</span>
+                </a>
+                <div class="category-item">
+                    <span class="category-icon">📦</span>
+                    <span class="category-text">Предметы</span>
+                    <span class="category-desc">Доступные предметы и их использование</span>
+                </div>
+                <div class="category-item">
+                    <span class="category-icon">🕺</span>
+                    <span class="category-text">Анимации</span>
+                    <span class="category-desc">Все анимации и их отображение</span>
+                </div>
+                <div class="category-item">
+                    <span class="category-icon">✨</span>
+                    <span class="category-text">Скины</span>
+                    <span class="category-desc">Каталог скинов на оружие и бронежилеты</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="navigation-section">
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🛠️</span>
+                    <span class="nav-title">Подготовка</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Перед началом игры</p>
+                    <ul>
+                        <li>
+                            <strong>Установка игры</strong>
+                            <p class="nav-item-desc">Скачайте и установите GTA 5 через официальный лаунчер. Убедитесь,
+                                что у вас установлена последняя версия игры.</p>
+                        </li>
+                        <li>
+                            <strong>Дополнительное ПО</strong>
+                            <p class="nav-item-desc">Установите необходимые моды и дополнения для игры на RP серверах.
+                                Потребуется RageMP или FiveM в зависимости от сервера.</p>
+                        </li>
+                        <li>
+                            <strong>Серверы GTA 5 RP</strong>
+                            <p class="nav-item-desc">Выберите подходящий сервер из списка доступных. Каждый сервер имеет
+                                свои правила и особенности игрового процесса.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🍼</span>
+                    <span class="nav-title">Начало игры</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Полезно для новичков</p>
+                    <ul>
+                        <li>
+                            <strong>Первые шаги</strong>
+                            <p class="nav-item-desc">Создайте своего персонажа, пройдите обучение и ознакомьтесь с
+                                основными механиками игры. Изучите интерфейс и управление.</p>
+                        </li>
+                        <li>
+                            <strong>Автошкола</strong>
+                            <p class="nav-item-desc">Получите водительские права, пройдя обучение в автошколе. Это
+                                необходимо для управления транспортом в игре.</p>
+                        </li>
+                        <li>
+                            <strong>Начальные квесты</strong>
+                            <p class="nav-item-desc">Выполните вводные квесты, которые помогут вам освоиться в мире игры
+                                и получить первые награды.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🎮</span>
+                    <span class="nav-title">Основы игры</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Основной контент на проекте</p>
+                    <ul>
+                        <li>
+                            <strong>Группа</strong>
+                            <p class="nav-item-desc">Создайте или присоединитесь к группе игроков. Вместе вы сможете
+                                выполнять сложные задания и развивать свой бизнес.</p>
+                        </li>
+                        <li>
+                            <strong>Рынок</strong>
+                            <p class="nav-item-desc">Покупайте и продавайте предметы, транспорт и недвижимость на
+                                игровом рынке. Следите за ценами и выгодными предложениями.</p>
+                        </li>
+                        <li>
+                            <strong>Университет</strong>
+                            <p class="nav-item-desc">Получите образование в университете, чтобы открыть доступ к новым
+                                профессиям и повысить свои навыки персонажа.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">📍</span>
+                    <span class="nav-title">Важные места</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Ключевые локации штата</p>
+                    <ul>
+                        <li>
+                            <strong>Мэрия</strong>
+                            <p class="nav-item-desc">Центр политической жизни. Здесь можно устроиться на работу,
+                                получить паспорт и лицензии.</p>
+                        </li>
+                        <li>
+                            <strong>Полицейский участок</strong>
+                            <p class="nav-item-desc">Место, где можно оплатить штрафы, сообщить о преступлении или
+                                сдаться с повинной.</p>
+                        </li>
+                        <li>
+                            <strong>Больница</strong>
+                            <p class="nav-item-desc">Получите квалифицированную медицинскую помощь, пройдите
+                                обследование
+                                и оформите медкарту.</p>
+                        </li>
+                        <li>
+                            <strong>Авторынок</strong>
+                            <p class="nav-item-desc">Площадка для покупки и продажи автомобилей. Широкий выбор
+                                транспортных средств на любой вкус.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🗺️</span>
+                    <span class="nav-title">Карта</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Интерактивная навигация</p>
+                    <ul>
+                        <li>
+                            <strong><a href="map/index.html" class="section-link" style="margin-left: 0;">Открыть
+                                    карту</a></strong>
+                            <p class="nav-item-desc">Полноэкранная интерактивная карта с отображением всех важных мест,
+                                бизнесов и транспорта.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">💼</span>
+                    <span class="nav-title">Работы</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Варианты заработать денег</p>
+                    <ul>
+                        <li>
+                            <strong>Кладоискатель</strong>
+                            <p class="nav-item-desc">Ищите сокровища по всей карте, используя металлоискатель. Найденные
+                                предметы можно продать за хорошую цену.</p>
+                        </li>
+                        <li>
+                            <strong>Грибник</strong>
+                            <p class="nav-item-desc">Собирайте редкие грибы в лесах и продавайте их. Некоторые виды
+                                грибов очень ценятся на рынке.</p>
+                        </li>
+                        <li>
+                            <strong>Сыщик <span class="badge">Новое</span></strong>
+                            <p class="nav-item-desc">Работайте частным детективом, расследуйте дела и находите пропавших
+                                людей. Интересная и прибыльная профессия.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🏖️</span>
+                    <span class="nav-title">Всё о досуге</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Хорошо провести время</p>
+                    <ul>
+                        <li>
+                            <strong>Maze Bank Arena</strong>
+                            <p class="nav-item-desc">Посетите арену для участия в различных соревнованиях и событиях.
+                                Зарабатывайте награды и получайте удовольствие от игры.</p>
+                        </li>
+                        <li>
+                            <strong>Казино</strong>
+                            <p class="nav-item-desc">Играйте в азартные игры в казино. Рулетка, блэкджек, слоты -
+                                множество развлечений для любителей риска.</p>
+                        </li>
+                        <li>
+                            <strong>Мировые квесты</strong>
+                            <p class="nav-item-desc">Участвуйте в глобальных событиях и квестах, которые проходят на
+                                всех серверах. Получайте уникальные награды.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🎉</span>
+                    <span class="nav-title">Тематические события</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Уникальные системные мероприятия</p>
+                    <ul>
+                        <li>
+                            <strong>Хэллоуинский ивент 2025</strong>
+                            <p class="nav-item-desc">Специальное событие на Хэллоуин с тематическими заданиями,
+                                костюмами и уникальными наградами. Страшные приключения ждут!</p>
+                        </li>
+                        <li>
+                            <strong>Летняя вечеринка 2025</strong>
+                            <p class="nav-item-desc">Большое летнее событие с пляжными развлечениями, конкурсами и
+                                специальными наградами. Отдыхайте и веселитесь!</p>
+                        </li>
+                        <li>
+                            <strong>День святого Валентина 2025</strong>
+                            <p class="nav-item-desc">Романтическое событие для пар. Выполняйте специальные задания
+                                вместе и получайте эксклюзивные награды.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">👮🏻‍♂️</span>
+                    <span class="nav-title">Гос</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Все о государственной службе</p>
+                    <ul>
+                        <li>
+                            <strong>Общая информация</strong>
+                            <p class="nav-item-desc">Узнайте о работе в государственных структурах: полиция, медики,
+                                правительство. Требования и возможности для каждого департамента.</p>
+                        </li>
+                        <li>
+                            <strong>Система вызовов</strong>
+                            <p class="nav-item-desc">Как работает система вызовов экстренных служб. Как правильно
+                                вызывать полицию, скорую помощь и другие службы.</p>
+                        </li>
+                        <li>
+                            <strong>База данных</strong>
+                            <p class="nav-item-desc">Доступ к базе данных граждан, транспортных средств и нарушений.
+                                Используется государственными службами для работы.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🏴‍☠️</span>
+                    <span class="nav-title">Крайм</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Все о криминальном мире</p>
+                    <ul>
+                        <li>
+                            <strong>Уничтожение камер</strong>
+                            <p class="nav-item-desc">Узнайте, как уничтожать камеры видеонаблюдения для совершения
+                                преступлений. Будьте осторожны - это незаконно!</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">👨‍👩‍👦</span>
+                    <span class="nav-title">Семьи</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Играйте все вместе</p>
+                    <ul>
+                        <li>
+                            <strong>Создание организации</strong>
+                            <p class="nav-item-desc">Создайте свою организацию или семью, пригласите друзей. Вместе вы
+                                сможете достичь большего в игре.</p>
+                        </li>
+                        <li>
+                            <strong>Управление организацией</strong>
+                            <p class="nav-item-desc">Управляйте членами организации, распределяйте роли и обязанности.
+                                Организуйте совместные мероприятия и бизнес.</p>
+                        </li>
+                        <li>
+                            <strong>Офис организации</strong>
+                            <p class="nav-item-desc">Арендуйте или купите офис для вашей организации. Здесь вы сможете
+                                проводить встречи и планировать деятельность.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🚗</span>
+                    <span class="nav-title">Транспорт</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Всё о транспорте и больше</p>
+                    <ul>
+                        <li>
+                            <strong>Регистрация транспорта</strong>
+                            <p class="nav-item-desc">Зарегистрируйте свой транспорт в отделе регистрации. Это необходимо
+                                для законного использования транспорта в городе.</p>
+                        </li>
+                        <li>
+                            <strong>Штрафстоянка</strong>
+                            <p class="nav-item-desc">Если ваш транспорт был эвакуирован, вы можете забрать его со
+                                штрафстоянки, оплатив штраф и услуги эвакуатора.</p>
+                        </li>
+                        <li>
+                            <strong>Система видеонаблюдения</strong>
+                            <p class="nav-item-desc">Камеры видеонаблюдения установлены по всему городу. Они помогают
+                                полиции отслеживать нарушения и преступления.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">💵</span>
+                    <span class="nav-title">Бизнесы</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Как заработать миллион</p>
+                    <ul>
+                        <li>
+                            <strong>Общая информация</strong>
+                            <p class="nav-item-desc">Узнайте о всех возможностях заработка в игре: бизнесы, работы,
+                                инвестиции. Выберите подходящий способ для себя.</p>
+                        </li>
+                        <li>
+                            <strong>Магазин 24/7</strong>
+                            <p class="nav-item-desc">Откройте круглосуточный магазин. Управляйте ассортиментом,
+                                нанимайте сотрудников и развивайте свой бизнес.</p>
+                        </li>
+                        <li>
+                            <strong>Тату-салон</strong>
+                            <p class="nav-item-desc">Создайте тату-салон и предлагайте услуги нанесения татуировок.
+                                Популярная услуга среди игроков.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="nav-category">
+                <div class="nav-header" onclick="toggleSection(this)">
+                    <span class="nav-icon">🌟</span>
+                    <span class="nav-title">Сезонный пропуск</span>
+                    <span class="nav-toggle">▼</span>
+                </div>
+                <div class="nav-content">
+                    <p class="nav-description">Море веселья и наград</p>
+                    <ul>
+                        <li>
+                            <strong>Летний пропуск 2025</strong>
+                            <p class="nav-item-desc">Приобретите сезонный пропуск и получайте уникальные награды за
+                                выполнение заданий. Эксклюзивные предметы, транспорт и многое другое ждут вас!</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="catalog-section">
+            <h2>Каталог</h2>
+            <div class="catalog-grid">
+                <div class="catalog-item">
+                    <span class="catalog-icon">🔫</span>
+                    <span class="catalog-text">Оружие</span>
+                </div>
+                <a href="transport.html" class="catalog-item">
+                    <span class="catalog-icon">🚘</span>
+                    <span class="catalog-text">Транспорт</span>
+                </a>
+                <div class="catalog-item">
+                    <span class="catalog-icon">👤</span>
+                    <span class="catalog-text">Персонажи</span>
+                </div>
+                <div class="catalog-item disabled">
+                    <span class="catalog-icon">👔</span>
+                    <span class="catalog-text">Одежда</span>
+                    <span class="status-badge">В разработке</span>
+                </div>
+                <div class="catalog-item disabled">
+                    <span class="catalog-icon">🔧</span>
+                    <span class="catalog-text">Модификации транспорта</span>
+                    <span class="status-badge">В разработке</span>
+                </div>
+                <div class="catalog-item disabled">
+                    <span class="catalog-icon">📦</span>
+                    <span class="catalog-text">Объекты</span>
+                    <span class="status-badge">В разработке</span>
+                </div>
+                <div class="catalog-item disabled">
+                    <span class="catalog-icon">🔍</span>
+                    <span class="catalog-text">Интерьеры</span>
+                    <span class="status-badge">В разработке</span>
+                </div>
+                <div class="catalog-item disabled">
+                    <span class="catalog-icon">✨</span>
+                    <span class="catalog-text">Эффекты</span>
+                    <span class="status-badge">В разработке</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Вся информация, размещённая на сайте, носит исключительно ознакомительный характер и не является
+                публичной офертой.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
